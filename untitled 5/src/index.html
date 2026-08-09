@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💗 Per le mie amiche 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CONTENITORE DEI CUORI -->
+    <div id="hearts"></div>
+
+    <!-- SCHERMATA 1 -->
+    <section class="screen active" id="screen1">
+        <div class="kitty-bg"><div class="kitty-pixel"></div></div>
+        <div class="content">
+            <div class="small-heart">♥</div>
+            <h1>PER LE MIE AMICHE</h1>
+            <p class="subtitle">💗 vi voglio bene 💗</p>
+            <div class="buttons">
+                <button class="yes" onclick="switchScreen('screen2')">una sorpresa per voi</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHERMATA 2 -->
+    <section class="screen" id="screen2">
+        <div class="kitty-bg"><div class="kitty-pixel"></div></div>
+        <div class="content">
+            <div class="pixel-heart-big">♥</div>
+            <h2>E voi? mi volete bene?</h2>
+            <p class="subtitle">Sì o no?</p>
+            <div class="buttons">
+                <button class="yes" onclick="switchScreen('screen3')">Sì</button>
+                <button class="no" id="no2">No</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHERMATA 3 -->
+    <section class="screen" id="screen3">
+        <div class="kitty-bg"><div class="kitty-pixel"></div></div>
+        <div class="content">
+            <h1>LO SAPEVO CHE AVRESTE RISPOSTO SÌ 💕</h1>
+            <div class="buttons">
+                <button class="yes" onclick="switchScreen('screen4')">E ORA...</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHERMATA 4 -->
+    <section class="screen" id="screen4">
+        <div class="kitty-bg"><div class="kitty-pixel"></div></div>
+        <div class="content">
+            <h1>IO INVECE VI ODIO 😾💢</h1>
+            <p class="subtitle">(scherzo, vi voglio bene davvero🤗)</p>
+                    
+          
+              
+                <p> ci si vede a settembre pupe 💗</p>
+            <div class="buttons">
+                <button class="yes" onclick="switchScreen('screen1')">RICOMINCIA</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
